@@ -34,7 +34,7 @@
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^2.32.0",
     "eslint-config-custom": "workspace:*",
-    "glob": "^10.5.0",
+    "glob": "^14.0.6",
     "mocha": "^10.8.2",
     "vscode": "^1.1.37"
   }
